@@ -1,0 +1,15 @@
+# Node dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Prisma generated files
+/src/generated/prisma/
+
+# AI / ML models
+models/
+ai/
+
+# Python virtual environment
+venv/

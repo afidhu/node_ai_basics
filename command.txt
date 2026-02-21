@@ -1,0 +1,18 @@
+start server=>uvicorn server:app --host 0.0.0.0 --port 8080
+
+body format=
+{
+    "input": "Explain what computer programming is in simple words:",
+    "max_new_tokens": 50
+}
+
+
+//////git
+
+echo "# node_ai_basics" >> README.md
+git init
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/afidhu/node_ai_basics.git
+git push -u origin main
